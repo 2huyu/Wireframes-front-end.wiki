@@ -1,0 +1,5 @@
+# 1- O problema ou oportunidade percebida;
+## A expansão da internet traz consigo mesma um aumento exponencial da complexidade da mesma, sendo assim surgem problemas que pessoas leigas quanto a internet podem acabar por não conseguir resolver ou pesquisar formas de resolver estes problemas, nesse contexto que o nosso sistema surge.
+
+# 2- A razão ou justificativa para esta demanda;
+## Como citado no tópico anterior, a complexidade da internet e seus problemas aliena pessoas sem muito conhecimento sobre, tornando um problema em algo difícil de ser solucionado por pessoas leigas, a intenção do nosso sistema é tornar essa interação mais simplificada e tentar oferecer explicações sobre os métodos utilizados para solução dos problemas que a maioria das pessoas leigas podem enfrentar em relação com a internet.
